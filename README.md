@@ -71,11 +71,12 @@
   "cluster_id": "CMP-03",
   "cluster_type": "abuse_campaign",
   "related_cluster_id": null,
-  "planted_markers": {
-    "referral_code": "REF-8K2Q",
-    "link": "bit.ly/xxxx",
-    "contact": "whatsapp"
-  }
+  "planted_markers": {"referral_code": "REF-8K2Q", "link": "bit.ly/xxxx", "contact": "whatsapp"},
+  "obfuscation": ["leet", "spacing"],
+  "reported": true,
+  "type": null, "queue": null, "priority": null,
+  "ground_truth_answer": null
+}
 ```
 
 ---
