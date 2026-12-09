@@ -16,16 +16,16 @@
        │
        ▼
 ┌──────────────────────────────────────────────────────────┐
-│ Gate 1: 정책 기반 1차 문맥 분류 (LLM + spam_policy.md)    │
-│  - 영문 운영 매뉴얼(.md) 기반 의도(CTA) 및 금지 조항 대조  │
-│  - 인코딩 깨짐(???) 및 혼합 문맥의 임의 스팸 삭제 금지    │
+│ Gate 1: 정책 기반 1차 문맥 분류 (LLM + spam_policy.md)      │
+│  - 영문 운영 매뉴얼(.md) 기반 의도(CTA) 및 금지 조항 대조      │
+│  - 인코딩 깨짐(???) 및 혼합 문맥의 임의 스팸 삭제 금지         │
 └──────┬───────────────────────────────────────────────────┘
        │ 1차 판정 결과 (SPAM / NORMAL / SECURITY / REVIEW)
        ▼
 ┌──────────────────────────────────────────────────────────┐
-│ Gate 2: 임베딩 유사도 사후 검증 (Statistical Audit)        │
-│  - 정상 티켓 군집(Centroid) 대비 코사인 유사도 분포 대조   │
-│  - [충돌 감지] SPAM 판정 + 높은 정상 유사도 → 기권(Abstain) │
+│ Gate 2: 임베딩 유사도 사후 검증 (Statistical Audit)         │
+│  - 정상 티켓 군집(Centroid) 대비 코사인 유사도 분포 대조       │
+│  - [충돌 감지] SPAM 판정 + 높은 정상 유사도 → 기권(Abstain)   │
 └──────┬───────────────────────────────────────────────────┘
        │
        ├──▶ [명확한 광고/난독화 스팸] ──▶ Abuse Filter (자동 격리)
@@ -75,14 +75,7 @@
     "referral_code": "REF-8K2Q",
     "link": "bit.ly/xxxx",
     "contact": "whatsapp"
-  },
-  "obfuscation": ["leet", "spacing"],
-  "reported": true,
-  "type": null,
-  "queue": "Abuse Filter",
-  "priority": null,
-  "ground_truth_answer": null
-}
+  }
 ```
 
 ---
