@@ -1,0 +1,613 @@
+[
+  {
+    "ticket_id": "TCK-NORM-00001",
+    "subject": "Account Disruption",
+    "body": "Dear Customer Support Team,\\n\\nI am writing to report a significant problem with the centralized account management portal, which currently appears to be offline. This outage is blocking access to account settings, leading to substantial inconvenience. I have attempted to log in multiple times using different browsers and devices, but the issue persists.\\n\\nCould you please provide an update on the outage status and an estimated time for resolution? Also, are there any alternative ways to access and manage my account during this downtime?",
+    "label": "normal",
+    "type": "Incident",
+    "queue": "Technical Support",
+    "priority": "high",
+    "tags": [
+      "Account",
+      "Disruption",
+      "Outage",
+      "IT",
+      "Tech Support"
+    ],
+    "ground_truth_answer": "Thank you for reaching out, <name>. We are aware of the outage affecting the centralized account management system, and our technical team is actively working to resolve the issue. In the meantime, we suggest using alternative methods to manage your account, with a focus on restoring service as quickly as possible. We will provide an update as soon as the service is back online. We apologize for the inconvenience and appreciate your patience. If you have any further questions, please let us know."
+  },
+  {
+    "ticket_id": "TCK-NORM-00002",
+    "subject": "Query About Smart Home System Integration Features",
+    "body": "Dear Customer Support Team,\\n\\nI hope this message reaches you well. I am reaching out to request detailed information about the capabilities of your smart home integration products listed on your website. As a potential customer aiming to develop a seamlessly interconnected home environment, it is essential to understand how your products interact with various smart home platforms.\\n\\nCould you kindly provide detailed compatibility information with popular smart home ecosystems such as Amazon Alexa, Google Assistant, and Apple?",
+    "label": "normal",
+    "type": "Request",
+    "queue": "Returns and Exchanges",
+    "priority": "medium",
+    "tags": [
+      "Product",
+      "Feature",
+      "Tech Support"
+    ],
+    "ground_truth_answer": "Thank you for your inquiry. Our products support integration with Amazon Alexa, Google Assistant, and Apple HomeKit. Compatibility details can differ depending on the specific item; please let us know which models you are interested in. The setup process is generally user-friendly but may require professional installation. We regularly update our software to provide enhanced features. For comprehensive information on compatibility with upcoming updates, please specify the models you are considering."
+  },
+  {
+    "ticket_id": "TCK-NORM-00003",
+    "subject": "Inquiry Regarding Invoice Details",
+    "body": "Dear Customer Support Team,\\n\\nI hope this message finds you well. I am reaching out to request clarification about the billing and payment procedures linked to my account. Recently, I observed some inconsistencies in the charges applied and would like to ensure I fully understand the billing cycle, accepted payment options, and any potential extra charges.\\n\\nFirstly, I would be grateful if you could provide a detailed explanation of how the billing cycle functions. Specifically, I am interested in knowing the start and end dates.\\n\\nThank you for your assistance regarding these billing inquiries.",
+    "label": "normal",
+    "type": "Request",
+    "queue": "Billing and Payments",
+    "priority": "low",
+    "tags": [
+      "Billing",
+      "Payment",
+      "Account",
+      "Documentation",
+      "Feedback"
+    ],
+    "ground_truth_answer": "We appreciate you reaching out with your billing questions. The billing period generally begins on the first day of the month and concludes on the last day, with payments due by the 10th of the following month. We accept credit cards, bank transfers, and certain online payment services; credit card transactions are typically processed the quickest. Late payments may incur fees based on the due date, and any additional processing charges depend on the chosen payment method. You can review your statements for detailed payment information."
+  },
+  {
+    "ticket_id": "TCK-NORM-00004",
+    "subject": "Question About Marketing Agency Software Compatibility",
+    "body": "Dear Support Team,\\n\\nI hope this message reaches you well. I am reaching out to ask about the compatibility of your products with the specific needs of marketing agencies. Our company is considering adopting these solutions to streamline our current marketing processes and wants to confirm that the products are fully compatible with the tools and platforms we currently utilize.\\n\\nCould you please supply detailed information regarding the compatibility of your products with popular marketing software, CRM systems, email marketing applications, and analytics platforms? Additionally, I would appreciate any relevant case studies or documentation tailored to our use case.",
+    "label": "normal",
+    "type": "Problem",
+    "queue": "Sales and Pre-Sales",
+    "priority": "medium",
+    "tags": [
+      "Product",
+      "Feature",
+      "Feedback",
+      "Tech Support"
+    ],
+    "ground_truth_answer": "Thank you for your inquiry. Our product supports integration with major CRM, email marketing, and analytics platforms through APIs and customization options. Please specify the tools you are using so we can provide you with detailed documentation and relevant case studies."
+  },
+  {
+    "ticket_id": "TCK-NORM-00005",
+    "subject": "Feature Query",
+    "body": "Dear Customer Support,\\n\\nI hope this message reaches you in good health. I am eager to learn more about the features of one of your products. Would you be able to share comprehensive details about its functionalities, specifications, and any distinctive characteristics it may possess? Additionally, if there are user manuals, tutorials, or demonstration videos available, I would be grateful if you could provide those resources. Gaining a thorough understanding of the features will assist me in making an informed decision regarding the product.\\n\\nThank you very much for your assistance. I look forward to your prompt reply.\\n\\nBest regards",
+    "label": "normal",
+    "type": "Request",
+    "queue": "Technical Support",
+    "priority": "high",
+    "tags": [
+      "Feature",
+      "Product",
+      "Documentation",
+      "Feedback"
+    ],
+    "ground_truth_answer": "Thank you for your inquiry. Please specify which product you are interested in, so I can provide detailed information, features, and relevant resources."
+  },
+  {
+    "ticket_id": "TCK-NORM-00006",
+    "subject": "System Interruptions",
+    "body": "Dear Customer Support Team,\\n\\nI am submitting a report regarding multiple system service disruptions that are currently interfering with project operations and client interactions. These interruptions have notably reduced efficiency and caused delays in meeting important deadlines.\\n\\nInitial assessments suggest that the primary issue may be linked to widespread failures in network hardware connectivity. We have already carried out several basic troubleshooting procedures, such as rebooting devices and performing initial system checks, but the problems persist.",
+    "label": "normal",
+    "type": "Incident",
+    "queue": "Service Outages and Maintenance",
+    "priority": "high",
+    "tags": [
+      "Outage",
+      "Disruption",
+      "Performance",
+      "IT",
+      "Tech Support"
+    ],
+    "ground_truth_answer": "Thank you for bringing the system disruptions to our attention. We understand the importance of maintaining stable services for project workflows and client communications, and we apologize for the inconvenience caused. To assist us in diagnosing the issue, could you please provide specific details about the affected systems or services, the approximate start time of the outages, and any error messages or logs you've encountered? Additionally, let us know if the outages are impacting users at a single location or across multiple sites."
+  },
+  {
+    "ticket_id": "TCK-NORM-00007",
+    "subject": "Connectivity Problems with Printer on MacBook Pro",
+    "body": "Dear Support Team,\\n\\nI am reporting a recurring issue with the Laser Printer when printing from MacBook Pros running macOS 15. Several team members have recently encountered this problem, which appears to be connected to the latest macOS 15 system updates.\\n\\nWe believe the root cause might be a driver compatibility issue due to the updated operating systems or printer firmware. To troubleshoot, we have restarted the printers and MacBook devices, reinstalled the printer drivers, and verified configurations.",
+    "label": "normal",
+    "type": "Incident",
+    "queue": "Technical Support",
+    "priority": "medium",
+    "tags": [
+      "Network",
+      "Hardware",
+      "Performance",
+      "Bug",
+      "Compatibility"
+    ],
+    "ground_truth_answer": "Thank you for reaching out regarding the connectivity problems with the Laser Printer on MacBook Pros after recent macOS 15 updates. We understand how disruptive this can be and appreciate your efforts in troubleshooting so far. To assist you further, please confirm the specific MacBook model and current macOS version you are using (including whether you have iOS devices like iPhones or iPads). Also, provide the model and driver version of the Laser Printer installed. Meanwhile, we recommend..."
+  },
+  {
+    "ticket_id": "TCK-NORM-00008",
+    "subject": "VPN Access Issue",
+    "body": "Customer Support,\\n\\nWe are encountering a disruption in VPN-router connectivity that is impacting several devices, notably essential remote telemedicine systems and EMR integrations. Attempts to resolve the issue by restarting affected devices and resetting the router have been unsuccessful. We suspect the problem may be related to firmware discrepancies following recent network configuration updates. This disruption is significantly affecting our operations, and we urgently need assistance to identify and fix the root cause. Kindly advise on additional troubleshooting steps.",
+    "label": "normal",
+    "type": "Incident",
+    "queue": "Product Support",
+    "priority": "medium",
+    "tags": [
+      "Network",
+      "Disruption",
+      "VPN",
+      "Tech Support"
+    ],
+    "ground_truth_answer": "Thank you for reporting this problem. Please provide the model of your VPN router, the current firmware version, and details of any recent network modifications. This information will assist us in diagnosing the issue and recommending suitable troubleshooting measures or firmware updates."
+  },
+  {
+    "ticket_id": "TCK-NORM-00009",
+    "subject": "Immediate Help Needed: Technical Problem with Cloud SaaS Service",
+    "body": "Dear Customer Support Team,\\n\\nI am submitting a report regarding a technical problem encountered with the Cloud SaaS platform, which is currently disrupting our business activities. I have observed that certain features are not functioning as expected, causing interruptions that hinder workflow efficiency.\\n\\nIn particular, I am facing sporadic connectivity issues when trying to access the platform. Sometimes, the system fails to load the dashboard, and the data displayed appears outdated or incomplete. Furthermore, the response times for executing commands have significantly increased, resulting in delays.",
+    "label": "normal",
+    "type": "Problem",
+    "queue": "IT Support",
+    "priority": "medium",
+    "tags": [
+      "Bug",
+      "Crash",
+      "Network",
+      "Performance",
+      "Disruption",
+      "Outage",
+      "Tech Support"
+    ],
+    "ground_truth_answer": "Thanks for providing detailed information about the issue with the Cloud SaaS platform. We apologize for the inconvenience and understand the impact on your business. To assist us further, could you please confirm if the problem is affecting specific user accounts, and share any relevant error messages or screenshots? Also, let us know your current browser and operating system versions. Our technical team is ready to escalate this matter and work towards a swift resolution. Feel free to contact us by phone if needed."
+  },
+  {
+    "ticket_id": "TCK-NORM-00010",
+    "subject": "Inquiry for Detailed Information on Agency Offerings",
+    "body": "Dear Customer Support Team,\\n\\nI hope this message reaches you well. I am writing to request detailed information about the services provided by your agency. Specifically, I am interested in understanding the variety of services available, the pricing models, and any special packages or offers that might be applicable.\\n\\nAdditionally, I would appreciate it if you could send brochures, service contracts, and case studies highlighting your previous work and client success stories. This information will greatly help me in making an informed decision.",
+    "label": "normal",
+    "type": "Request",
+    "queue": "Product Support",
+    "priority": "high",
+    "tags": [
+      "Product",
+      "Service",
+      "Feedback",
+      "Sales"
+    ],
+    "ground_truth_answer": "Thank you for your interest in our agency's services. We offer a comprehensive selection of solutions including digital marketing, brand management, content creation, and campaign planning. Our pricing is flexible; standard packages can be customized to meet specific client requirements, and we often have special promotions. We are happy to send brochures, service agreements, and case studies that showcase our clients' successes. Please reply with your preferred email address to receive these materials. We look forward to assisting you through the onboarding process."
+  },
+  {
+    "ticket_id": "TCK-NORM-00011",
+    "subject": "Request for Issue Explanation",
+    "body": "Dear Customer Support Team,\\n\\nI hope this message reaches you well. I am reaching out to request help with a problem I am experiencing. Unfortunately, I am not entirely sure how to clearly describe the issue, which makes it difficult to specify the exact nature of the problem.\\n\\nWhen I try to use the service, I observe unexpected behavior and cannot identify the precise cause. There are error messages and notifications, which make it challenging to provide a detailed description. I have attempted basic troubleshooting steps, such as restarting the application and checking for updates.",
+    "label": "normal",
+    "type": "Incident",
+    "queue": "Product Support",
+    "priority": "medium",
+    "tags": [
+      "Bug",
+      "Issue",
+      "Disruption",
+      "Support"
+    ],
+    "ground_truth_answer": "Thank you for providing details about the issue. To assist you further, could you please describe the unexpected behavior you have observed while using the service? If possible, include the steps you took that led to the problem and attach relevant screenshots. Additionally, please inform us about your device type, operating system, and application version. This information will help us investigate and resolve the issue more efficiently."
+  },
+  {
+    "ticket_id": "TCK-NORM-00012",
+    "subject": "Inquiry for In-Depth Details on Financial Institution Offerings",
+    "body": "Dear Customer Support Team,\\n\\nI hope this message reaches you in good health. I am writing to request detailed information about the spectrum of products provided by your financial institution. As a potential client, I am particularly eager to learn about the features, advantages, and terms linked to your investment and savings offerings.\\n\\nWould you be able to send comprehensive brochures or documentation that specify the details of your products? I am interested in information regarding account types, interest rates, fees, minimum deposit amounts, and any current promotional deals.",
+    "label": "normal",
+    "type": "Request",
+    "queue": "Customer Service",
+    "priority": "medium",
+    "tags": [
+      "Inquiry",
+      "Product",
+      "Feature",
+      "Customer Support"
+    ],
+    "ground_truth_answer": "Thank you for your interest in our financial products. We offer a diverse selection of investment and savings solutions tailored to various needs, including high-yield savings accounts, fixed-term deposits, mutual funds, and retirement plans. Each product features specific benefits, interest rates, fees, minimum deposit requirements, and caters to different risk levels suitable for various customer profiles. We will provide detailed brochures that cover all these aspects, along with information on our current promotional offers."
+  },
+  {
+    "ticket_id": "TCK-NORM-00013",
+    "subject": "Enhancing Multi-Unit Marketing Processes",
+    "body": "Dear Customer Support Team,\\n\\nI am reaching out to request comprehensive details on optimizing marketing workflows across multiple departments by utilizing advanced analytics, automation, and centralized account management. Our organization aims to improve campaign coordination and boost performance metrics across various marketing channels, believing that implementing such strategies will greatly enhance our overall marketing success.\\n\\nIn particular, I would like to understand the best practices for integrating data analytics tools that offer real-time insights across different teams.",
+    "label": "normal",
+    "type": "Request",
+    "queue": "Technical Support",
+    "priority": "high",
+    "tags": [
+      "Feature",
+      "Account",
+      "Marketing",
+      "Performance",
+      "Automation",
+      "Organization",
+      "Campaign"
+    ],
+    "ground_truth_answer": "Thank you for your inquiry, <name>. To provide relevant assistance, could you please specify which analytics and automation tools your teams are currently using? This will enable us to suggest compatible solutions, effective practices, and relevant case studies tailored to your environment."
+  },
+  {
+    "ticket_id": "TCK-NORM-00014",
+    "subject": "Inquiry for Comprehensive Marketing Service Details",
+    "body": "Dear Customer Support Team,\\n\\nI hope this message reaches you well. I am writing to request detailed information about your marketing offerings. Our company is currently considering new marketing approaches to strengthen our brand visibility and boost customer engagement, and we are keen to understand the array of services your team provides.\\n\\nSpecifically, I would like to learn about the various marketing packages available, including digital marketing solutions such as social media management, email marketing campaigns, and search engine optimization.",
+    "label": "normal",
+    "type": "Request",
+    "queue": "Customer Service",
+    "priority": "medium",
+    "tags": [
+      "Marketing",
+      "Feedback",
+      "Sales",
+      "Lead"
+    ],
+    "ground_truth_answer": "Thank you for your interest in our marketing solutions. We offer a variety of digital and traditional marketing packages, including social media management, SEO, email marketing, content development, print advertising, and more. Our pricing is adaptable, allowing us to create customized plans that suit your specific business requirements. We can also provide case studies relevant to your industry upon request. Please share your industry, business objectives, and budget preferences so we can deliver tailored information."
+  },
+  {
+    "ticket_id": "TCK-NORM-00015",
+    "subject": "Query About Future Service Disruptions and Maintenance Timelines",
+    "body": "Dear Customer Support Team,\\n\\nI hope this message finds you well. I am reaching out to request detailed details regarding the schedule and scope of upcoming service disruptions and maintenance activities that could affect access to critical systems, particularly big data repositories, analytical models, and automated investment platforms. Understanding the timing and duration of these events is crucial for us to plan accordingly and minimize potential operational interruptions.\\n\\nCould you please provide a thorough overview of the planned maintenance?",
+    "label": "normal",
+    "type": "Request",
+    "queue": "Service Outages and Maintenance",
+    "priority": "medium",
+    "tags": [
+      "Disruption",
+      "Maintenance",
+      "Notification",
+      "IT",
+      "Tech Support"
+    ],
+    "ground_truth_answer": "Thank you for reaching out about the upcoming service disruptions and maintenance schedules. The scheduled outages and maintenance windows in the near future are expected to impact big data lakes, analytical models, and automated investment platforms. Maintenance plans will include advance notifications with detailed information about the timing, affected components, expected downtime, and recommended preparations. For urgent issues during maintenance periods, you may contact our support hotline at <tel_num> to reach the designated support team."
+  },
+  {
+    "ticket_id": "TCK-NORM-00016",
+    "subject": "Proposal for Upgrades to Big Data Analytics Systems",
+    "body": "Dear Customer Support Team,\\n\\nI hope this message reaches you well. I am writing to request improvements to our existing big data analytics infrastructure. Our goal is to enhance support for advanced machine learning models developed in Python, enable automated rebalancing of investment portfolios, and customize ESG (Environmental, Social, and Governance) investment strategies tailored specifically for institutional clients.\\n\\nAt present, our system manages large data sets and aims to incorporate complex machine learning algorithms to deliver real-time analytics efficiently.",
+    "label": "normal",
+    "type": "Change",
+    "queue": "Technical Support",
+    "priority": "high",
+    "tags": [
+      "Product",
+      "Feature",
+      "Feedback",
+      "IT"
+    ],
+    "ground_truth_answer": "Thank you for sharing your upgrade proposals. To provide an accurate timeline for assessment, could you please specify the current setup of your platform and preferred technology stacks? This information will help us evaluate feasibility, required resources, and outline the subsequent steps."
+  },
+  {
+    "ticket_id": "TCK-NORM-00017",
+    "subject": "Guidelines for Incorporating Seagate Expansion Drives",
+    "body": "Dear Customer Support Team,\\n\\nI hope this message reaches you in good health. I am seeking comprehensive instructions on how to effectively integrate Seagate Expansion Desktop 6TB drives into healthcare storage solutions. My main priority is to guarantee that data management and storage procedures fully adhere to HIPAA and GDPR standards.\\n\\nCould you please share your suggestions for the best configuration of these drives within a healthcare setting? In particular, I am keen to learn about secure setup options that can assist in maintaining compliance.",
+    "label": "normal",
+    "type": "Request",
+    "queue": "Technical Support",
+    "priority": "high",
+    "tags": [
+      "Product",
+      "Documentation",
+      "Security",
+      "IT"
+    ],
+    "ground_truth_answer": "Thank you for your query. To provide precise advice, please specify your operating system and storage environment. We recommend implementing hardware encryption, enforcing strict access controls, performing regular firmware updates, and adopting secure backup practices to ensure compliance with HIPAA and GDPR regulations."
+  },
+  {
+    "ticket_id": "TCK-NORM-00018",
+    "subject": "Unable to Access Office Applications",
+    "body": "Dear Customer Support,\\n\\nWe are encountering a problem where employees are unable to open Excel, PowerPoint, and other Office programs on MacBook Air devices, despite having valid licenses. The issue started after a recent macOS update, which we suspect may have caused compatibility problems, possibly due to expired authentication tokens.\\n\\nTo attempt a fix, we rebooted the laptops, tried repairing Office, and re-entered Microsoft credentials. Regrettably, none of these actions resolved the issue, and the applications still cannot be accessed.\\n\\nWe would",
+    "label": "normal",
+    "type": "Incident",
+    "queue": "Human Resources",
+    "priority": "high",
+    "tags": [
+      "Account",
+      "Security",
+      "Compatibility",
+      "Tech Support"
+    ],
+    "ground_truth_answer": "Thank you for providing a detailed explanation of the issue. To assist you further, please specify any error messages encountered when launching Office applications. Also, verify whether your macOS version is up to date and confirm that the latest versions of Microsoft Office are installed. Since immediate access is critical, we can schedule a call at a convenient time to guide you through advanced troubleshooting steps. Please let us know your availability and any additional information."
+  },
+  {
+    "ticket_id": "TCK-NORM-00019",
+    "subject": "Query",
+    "body": "Dear Customer Support Team,\\n\\nI hope this message reaches you well. I am reaching out to request detailed billing details and payment options for a QuickBooks Online subscription. Specifically, I am interested in understanding the available plans, their pricing structures, and any tailored options for institutional clients within the financial services industry. It would be helpful to receive documentation on invoicing procedures, payment timelines, discounts, and any special terms applicable to organizations like ours.\\n\\nAdditionally, please",
+    "label": "normal",
+    "type": "Request",
+    "queue": "Billing and Payments",
+    "priority": "medium",
+    "tags": [
+      "Billing",
+      "Payment",
+      "Subscription",
+      "Product",
+      "Feedback"
+    ],
+    "ground_truth_answer": "Thank you for reaching out to us regarding your QuickBooks Online subscription inquiry. We are pleased to assist you with detailed billing information and payment options tailored for institutional clients in the financial services sector. QuickBooks Online offers several subscription tiers with varying features; institutional pricing discounts may also be available based on your organization's size and specific needs. We will send comprehensive documentation covering current plans, pricing details, invoicing processes, payment schedules, and any applicable discounts or special terms."
+  },
+  {
+    "ticket_id": "TCK-NORM-00020",
+    "subject": "Multiple Device Connection Problems",
+    "body": "Dear Customer Support,\\n\\nWe are experiencing extensive connectivity problems impacting numerous devices throughout the office. The issues have been observed with headsets, printers, and workstations all at once, significantly disrupting daily activities. Our initial investigation indicates that the cause may be a network outage or a misconfiguration within the system infrastructure.\\n\\nOur team has already tried several troubleshooting methods, including rebooting affected devices and swapping hardware components, but unfortunately, these efforts did not resolve the disruptions.",
+    "label": "normal",
+    "type": "Incident",
+    "queue": "IT Support",
+    "priority": "medium",
+    "tags": [
+      "Network",
+      "Disruption",
+      "Hardware",
+      "Tech Support"
+    ],
+    "ground_truth_answer": "Thank you for providing details about the connectivity problems affecting various devices. To assist you further, could you please specify whether the network outage affects both wired and wireless connections, and if any error messages are displayed on the devices? Also, kindly inform us of any recent modifications to your network configuration or infrastructure. If possible, please share relevant network logs or screenshots. We will prioritize your case and, if necessary, arrange a call at your convenience to accelerate the troubleshooting process."
+  },
+  {
+    "ticket_id": "TCK-SPAM-00001",
+    "subject": "photoshop , windows , office . cheap . main trending",
+    "body": "abasements darer prudently fortuitous undergone\nlighthearted charm orinoco taster\nrailroad affluent pornographic cuvier\nirvin parkhouse blameworthy chlorophyll\nrobed diagrammatic fogarty clears bayda\ninconveniencing managing represented smartness hashish\nacademies shareholders unload badness\ndanielson pure caffein\nspaniard chargeable levin",
+    "label": "spam",
+    "type": "Spam/Abuse",
+    "queue": "Abuse Filter",
+    "priority": "low",
+    "tags": [
+      "Spam",
+      "Ad"
+    ],
+    "ground_truth_answer": null
+  },
+  {
+    "ticket_id": "TCK-SPAM-00002",
+    "subject": "looking for medication ? we ` re the best source .",
+    "body": "it is difficult to make our material condition better by the best law , but it is easy enough to ruin it by bad laws .\nexcuse me . . . : ) you just found the\nbest and simpliest site for\nmedication on the net . no perscription , easy\ndelivery .\nprivate , secure , and easy .\nbetter see rightly on a pound a week than squint on a million .\nwe ` ve got\nanything that you will ever want .\nerection treatment pills , anti - depressant pills , weight loss , and\nmore ! http : / / splicings . bombahakcx . com / 3 /\nknowledge and human power are synonymous .\nonly high - quality stuff for low rates !\n100 % moneyback guarantee !\nthere is no god , nature sufficeth unto herself in no wise hath she need of an author .",
+    "label": "spam",
+    "type": "Spam/Abuse",
+    "queue": "Abuse Filter",
+    "priority": "low",
+    "tags": [
+      "Spam",
+      "Ad"
+    ],
+    "ground_truth_answer": null
+  },
+  {
+    "ticket_id": "TCK-SPAM-00003",
+    "subject": "vocable % rnd - word asceticism",
+    "body": "vcsc - brand new stock for your attention\nvocalscape inc - the stock symbol is : vcsc\nvcsc will be our top stock pick for the month of april - stock expected to\nbounce to 12 cents level\nthe stock hit its all time low and will bounce back\nstock is going to explode in next 5 days - watch it soar\nwatch the stock go crazy this and next week .\nbreaking news - vocalscape inc . announces agreement to resell mix network\nservices\ncurrent price : $ 0 . 025\nwe expect projected speculative price in next 5 days : $ 0 . 12\nwe expect projected speculative price in next 15 days : $ 0 . 15\nvocalscape networks inc . is building a company that ' s revolutionizing the\ntelecommunications industry with the most affordable phone systems , hardware ,\nonline software , and rates in canada and the us . vocalscape , a company with\nglobal reach , is receiving international attention for the development of voice\nover ip ( voip ) application solutions , including the award - winning eyefontm , a\nsoftphone for real - time pc - to - phone . we are an advanced implementer of pbx\nsystems for companies , call centers , itsps and service providers .\nvocalscape has created software and interactive solutions revolving around\nglobal communications and data voice convergence . companies use vocalscape for\nvoice over internet protocol applications like ip pbxs , softswitches , pc 2 phone\nand web 2 phone , providing real - time human interaction and information delivery\nover the internet . through vocalscape ' s solutions , businesses can offer a\nquality voice service to anywhere in the world at rates that are significantly\nlower than current long distance charges . we develop software to run voip\nnetworks , and sell , install and service our own branded voip gateways and\ngatekeeper control software . we also license our software to customers who want\nto brand their own voip solutions .\nvocalscape is committed to making great technology ; challenging the status quo ,\nand building a 21 st century company that changes the way businesses communicate\nand interact through the internet .\ncurrent price : $ 0 . 025\nwe expect projected speculative price in next 5 days : $ 0 . 12\nwe expect projected speculative price in next 15 days : $ 0 . 15\nbreaking news - vocalscape inc . announces agreement to resell mix network\nservices\n- - - - - - - - - -\nkatonah , n . y . , / prnewswire - firstcall via comtex / - - vocalscape , inc . pink : vcsc ) ,\nan emerging leader in the development of voice over internet protocol ( voip )\ntelephony solutions , announced today it has entered into a sales agent agreement\nwith mix networks , inc . a voip enhanced telephony service provider .\nthis agreement provides vocalscape ' s turnkey calling card customers with access\nto mix networks services including north american dids ( phone numbers ) and\ndomestic long distance termination . vocalscape will also be able to supply their\nclients with enhanced voip products including pre - paid calling through mix\nnetworks north american network .\nwe are excited to help companies launch voip business models using our solution\nwith the whole picture from the software to the network needed to route the\ncalls . mix networks gives us the ability to offer wholesale monthly flat rate\nplans and dids to our clients that allow for us to build business models like\npopular voip companies such as vonage and packet 8 , says ryan gibson , vp\nvocalscape networks\nsome legal words before you continue :\ninformation within this email contains forward looking statements within the\nmeaning of section 27 a of the securities act of 1933 and section 21 b of the\nsecurities exchange act of 1934 . any statements that express or involve\ndiscussions with respect to predictions , goals , expectations , beliefs , plans ,\nprojections , objectives , assumptions or future events or performance are not\nstatements of historical fact and may be forward looking statements . forward\nlooking statements are based on expectations , estimates and projections at the\ntime the statements are made that involve a number of risks and uncertainties\nwhich could cause actual results or events to differ materially from those\npresently anticipated . forward looking statements in this action may be\nidentified through the use of words such as : projects , foresee , expects ,\nestimates , believes , understands will , part of : anticipates , or that\nby statements indicating certain actions may , could , or might occur . all\ninformation provided within this email pertaining to investing , stocks ,\nsecurities must be understood as information provided and not investment advice .\nemerging equity alert advises all readers and subscribers to seek advice from a\nregistered professional securities representative before deciding to trade in\nstocks featured within this email . none of the material within this report shall\nbe construed as any kind of investment advice . please have in mind that the\ninterpretation of the witer of this newsletter about the news published by the\ncompany does not represent the company official statement and in fact may differ\nfrom the real meaning of what the news release meant to say . look the news\nrelease by yourself and judge by yourself about the details in it .\nin compliance with section 17 ( b ) , we disclose the holding of vcsc shares prior\nto the publication of this report . be aware of an inherent conflict of interest\nresulting from such holdings due to our intent to profit from the liquidation of\nthese shares . shares may be sold at any time , even after positive statements\nhave been made regarding the above company . since we own shares , there is an\ninherent conflict of interest in our statements and opinions . readers of this\npublication are cautioned not to place undue reliance on forward - looking\nstatements , which are based on certain assumptions and expectations involving\nvarious risks and uncertainties , that could cause results to differ materially\nfrom those set forth in the forward - looking statements .\nplease be advised that nothing within this email shall constitute a solicitation\nor an invitation to get position in or sell any security mentioned herein . this\nnewsletter is neither a registered investment advisor nor affiliated with any\nbroker or dealer . this newsletter was paid $ 49000 from third party to send this\nreport . all statements made are our express opinion only and should be treated\nas such . we may own , take position and sell any securities mentioned at any\ntime . this report includes forward - looking statements within the meaning of the\nprivate securities litigation reform act of 1995 . these statements may include\nterms as projected speculative price expect , believe , may , will ,\nsoar move , undervalued and intend or similar terms .",
+    "label": "spam",
+    "type": "Spam/Abuse",
+    "queue": "Abuse Filter",
+    "priority": "low",
+    "tags": [
+      "Spam",
+      "Ad"
+    ],
+    "ground_truth_answer": null
+  },
+  {
+    "ticket_id": "TCK-SPAM-00004",
+    "subject": "report 01405 !",
+    "body": "wffur attion brom est inst siupied 1 pgst our riwe asently rest .\ntont to presyou tew cons of benco 4 . yee : fater 45 y . o ust lyughtatums and inenced sorepit grathers aicy graghteave allarity . oarity wow to yur coons , as were then 60 ve mers of oite .\nithat yoit ? ! berst thar ! enth excives 2004 . . .",
+    "label": "spam",
+    "type": "Spam/Abuse",
+    "queue": "Abuse Filter",
+    "priority": "low",
+    "tags": [
+      "Spam",
+      "Ad"
+    ],
+    "ground_truth_answer": null
+  },
+  {
+    "ticket_id": "TCK-SPAM-00005",
+    "subject": "vic . odin n ^ ow",
+    "body": "berne hotbox carnal bride cutworm dyadic\nguardia continuous born gremlin akin counterflow hereafter vocabularian pessimum yaounde cannel bitch penetrate demagogue arbitrary egregious adenosine rubin gil luminosity delicti yarmulke sauterne selfadjoint agleam exeter picofarad consulate dichotomous boyhood balfour spheric frey pillory hoosier fibonacci cat handful",
+    "label": "spam",
+    "type": "Spam/Abuse",
+    "queue": "Abuse Filter",
+    "priority": "low",
+    "tags": [
+      "Spam",
+      "Ad"
+    ],
+    "ground_truth_answer": null
+  },
+  {
+    "ticket_id": "TCK-SPAM-00006",
+    "subject": "underpriced issue with high return on equity",
+    "body": "stock report .\ndont sieep on this stock ! this is a hot one !\ncompany : gaming transactions inc .\nstock symbol : ggts\ncurrentiy trading at : o . 30\nrating : strong purchase\nnear - term target : 0 . 45\nlong - term target : 1 . oo\nbreaking news for ggts :\ngaming transactions inc . ( ggts ) , a | eading provider of online gaming\nporta | management is pleased to announce that it has launched its\nproprietary gaming portal ( k e n o . com ) furthermore , the company has begun an\nintensive marketing campaign to support the | aunch and establish itself\nas the | eader in the online gaming industry .\n( k e n o . c o m ) is an oniine games destination where people piay\npopular casino style games to win real money . the foundation of the site is\nan online version of keno . the game of keno uses 80 balls numbered 1\nthru 8 o . every game , the house draws 20 bails at random and displays\ntheir numbers on screens ( called keno boards ) located on the website . the\nobject of the game is for the player to guess some of the numbers the\nhouse will draw . the site shall also have other popuiar games in the near\nfuture inciuding bingo , poker , blackjack , slots and video game versions\nof tabie games .\npatrick smyth , ceo of gaming transactions inc . , remarked that , the\ngames have been deveioped with the foresight to create a user - friendly\nexperience without loading times and a secure transaction system has been\ndeveioped with multipie layers of security and redundancy . we spent the\nnecessary time and resources to test our software to ensure its\nfunctionality and security . consumer focus groups were used in the deveiopment\nprocess to make sure that our players had an opulent experience online ,\nand future marketing efforts wi | | be aimed customer service and\nattention .\nabout the company :\ngaming transactions inc . is a deveioper and provider of online games\nand services for the online entertainment and gaming industries . the\ncompany ! s centra | licensed games portal , ( k e n o . c o m ) , is a\ndestination oniine gambling property where players may participate in a number\nof gambling and oniine gaming fixtures .\nthe foundation of the site is of course an online version of keno . the\ngame of keno uses 8 o bails numbered 1 thru 80 . every game , the house\ndraws 2 o balls at random and displays their numbers on screens ( called\nkeno boards ) | ocated on the website . the object of the game is for the\npiayer to guess some of the numbers the house will draw . the site also\nhas other popuiar games including poker , blackjack , slots and video game\nversions of tabie games .\ngaming transactions inc . is part of the oniine gambiing industry ,\nwhich is said to be one of the fastest growing industries on the internet .\n! ' the electronic gambling report forecasts that revenues will reach\n14 . 5 biliion by 2006 ! ( market statistics : - informa media grp . giobal\nrevenues from oniine gambiing wi | | reach 14 . 52 bi | | ion in 20 o 6 , up from\n3 . 81 biilion this year . this is according to a report from the informa\nmedia grp . , which says that the us wi | | generate 24 percent of all online\ngambling revenues in 2 oo 6 , whereas europe wil | generate 53 percent .\nnorth american oniine gambling revenues are expected to reach 1 . 99 biliion\nthis year and 3 . 85 bi | | ion in 2 oo 6 . in europe , revenues wil | grow from\n1 . 29 billion this year to 7 . 64 biilion in 2 oo 6 . oniine gambling\nrevenues wi | | be smailer in asia - pacific 379 miliion this year and 2 . 13\nbillion in 2 oo 6 ) and in the rest of the worid 143 million this year to 886\nmi | | ion in 2 oo 6 ) . and keno , the game , is one of the highest grossing\nproducts for many north american government bodies and pubiic gaming\ncorporations . easy to piay , quick , and profitabie , keno has become a favorite\nto gambiers who want the excitement of a lottery draw without having to\nwait for a weekiy offering combining sophisticated hardware , software\nand cutting edge encryption / decryption techniques keno . com has deveioped\nand | icensed a system , which is an optima | method for online gaming .\ninformation within this publication contains future looking statements\nwithin the meaning of section 27 a of the securities act of 1933 and\nsection 21 b of the securities exchange act of 1934 . any statements that\nexpress or involve discussions with respect to predictions ,\nexpectations , beliefs , pians , projections , objectives , goals , assumptions or future\nevents or performance are not statements of historica | fact and may be\nfuture looking statements . future | ooking statements are based on\nexpectations , estimates and projections at the time the statements are made\nthat involve a number of risks and uncertainties which couid cause\nactual results or events to differ materia | | y from those presently\nanticipated . future | ooking statements in this action may be identified through\nthe use of words such as projects , foresee , expects , will , anticipates ,\nestimates , believes , understands or that by statements indicating\ncertain actions may , could , or might occur . these future - | ooking statements\nare based on information currentiy avaiiabie and are subject to a\nnumber of risks , uncertainties and other factors that couid cause ggts ' s\nactua | resuits , performance , prospects or opportunities to differ\nmaterialiy from those expressed in , or impiied by , these future - | ooking\nstatements . as with many microcap stocks , today ' s company has additiona | risk\nfactors that raise doubt about its ability to continue as a going\nconcern . ggts is not a reporting company registered under the securities act\nof 1934 and hence there is | imited public information avaiiable about\nthe company . these risks , uncertainties and other factors include ,\nwithout | imitation , the company ' s growth expectations and ongoing funding\nrequirements , and specificaily , the company ' s growth prospects with\nscalable customers . other risks include the company ' s limited operating\nhistory , the company ' s history of operating losses , consumers ' acceptance ,\nthe company ' s use of licensed technoiogies , risk of increased\ncompetition , the potentia | need for additional financing , the conditions and\nterms of any financing that is consummated , the limited trading market for\nthe company ' s securities , the possibie volatility of the company ' s\nstock price , the concentration of ownership , and the potentia | fluctuation\nin the company ' s operating results . the publisher of this report does\nnot represent that the information contained in this message states ail\nmaterial facts or does not omit a material fact necessary to make the\nstatements therein not misieading . a | | information provided within this\nreport pertaining to investing , stocks , securities must be understood\nas information provided and not investment advice . the publisher of this\nnewsletter advises all readers and subscribers to seek advice from a\nregistered professional securities representative before deciding to\ntrade in stocks featured within this report . none of the materia | within\nthis report shall be construed as any kind of investment advice or\nsolicitation . many of these companies are on the verge of bankruptcy . you can\nlose al | your money by investing in this stock . the pubiisher of this\nreport is not a registered investment expert . subscribers should not\nview information herein as | egal , tax , accounting or investment advice .\nany reference to past performance ( s ) of companies are specially seiected\nto be referenced based on the favorabie performance of these companies .\nyou wouid need perfect timing to achieve the resuits in the exampies\ngiven . there can be no assurance of that happening . remember , as always ,\npast performance is not indicative of future results and a thorough due\ndiligence effort , inciuding a review of a company ' s fiiings at sec gov\nor edgar - online com when avaiiabie , shouid be compieted prior to\ninvesting . al | factua | information in this report was gathered from pubiic\nsources , including but not | imited to company websites and company press\nreleases . the pubiisher discloses the receipt of fifteen thousand\ndoilars from a third party , not an officer , director , or affiiiate\nshareholder of the company for the preparation of this oniine report . be aware\nof an inherent confiict of interest resulting from such compensation\ndue to the fact that this is a paid pubiication . the pubiisher of this\nreport beiieves this information to be reiiable but can make no assurance\nas to its accuracy or compieteness . use of the materia | within this\nreport constitutes your acceptance of these terms .\nif you wish to stop future maiiings , or if you feel you have been\nwrongfuliy placed in our membership , piease go here or send a biank\ne mai | with no thanks in the subject to ( - stoxo 042 @ yahoo . com - )",
+    "label": "spam",
+    "type": "Spam/Abuse",
+    "queue": "Abuse Filter",
+    "priority": "low",
+    "tags": [
+      "Spam",
+      "Ad"
+    ],
+    "ground_truth_answer": null
+  },
+  {
+    "ticket_id": "TCK-SPAM-00007",
+    "subject": "jump in to gain substantial ground immediately",
+    "body": "we are very excited about this new upcoming stock about to explode\nmontana oil and gas , inc . ( mogi ) to explore further opportunities in alberta\ncanada , is an energy deveioper in canada ' s most highiy coveted\nreservoirs .\naggressive investors and traders may want to watch montana oi | and gas\nagain this morning ! montana oil and gas inc . ( mogi - news ) announces\nthat the syivan lake oil and gas project is sti | | awaiting a rig at this\ntime . the surface lease has been constructed and we have\nbeen waiting for a rig to become avaiiabie for over two weeks , and\nanticipate this to happen next week at the latest .\nthe company has a 25 % working interest in the syivan lake project .\nsymbo | - mogi\ncurrent price - . 26\nreasons to consider mogi :\n1 . price charts confirm oi | prices are experiencing the strongest bul |\nmarket in a generation .\n2 . natura | gas prices have tripled in the | ast two years .\n3 . with multiple projects in high - gear and the expanding production on\nreserves potentialiy worth muiti - millions , mogi is seliing for less\nthan 1 / 4 the vaiue of its assets .\n4 . montana oi | and gas specializes in using new technology to turn\nunproductive oi | and gas deposits into profitabie enterprises . aiready\nshares in the oi | and gas sectorare rising faster than the overa | | market .\nin fact , four of dow jones ' ten top performing industry sectors for the\npast year are energy related . but it ' s in the mid - sized explorers and\ndeveiopers like montana oi | ( mogi ) that the biggest gains are being\nmade . in the last 12 months , many of these stocks made tripie and even\nquadruple returns .\nbreaking news ! !\napril 29 , - montana oil and gas reports the following update on its\nsylvan lake project . after several delays due to unseasonable weather and\nroad closures in the province of alberta , the contracted drilling rig\nwas moved onto location and ensign drilling has spudded the 5 - 3 - 38 - 3 w 5 m\nwell . the company anticipates the road bans to be lifted shortly in\ncompliance with government regulations and to resume drilling of the well\nimmediately there after .\nthe company ' s west lock project is also scheduled to resume completion\nof tie in upon lifting of the road ban .\nwith the continued interest in our sylvan lake project montana oil and\ngas has prepared a detailed project description .\nproject history\nthe sylvan lake oil and gas field was discovered in the late 1950 ' s and\nhas produced over 40 million barrels ( mbbls ) of high quality crude oil\nand 50 billion cubic feet ( bcf ) of associated natural gas ,\npredominantly from the mississippian pekisko and shunda formations . the field\nremains in production today and continues to be down spaced drilled and\nexpanded with the use of modern three and four dimension geophysics .\nthe original freehold lease on section 3 - 38 - 3 w 5 m was leased to a major\noil company , as was most of the sylvan lake field itself . an\nexploratory well was drilled by this major company in 7 - 3 - 38 - 3 w 5 m in 1958 and was\nabandoned after finding the shunda and pekisko formations completely\neroded by post depositional cutting . as a consequence , the major company\ndid no further exploration on this section and eventually bowed to the\ncomplaints of the freehold mineral rights owner and relinquished the\ndeeper mineral rights ( below the base of the jurassic formations ) on the\nwest one half of section 3 back to the freehold mineral rights owner in\nthe early 1960 ' s . this relinquishment was extraordinary at the time as\nmineral right severance had very seldom ever been done and more\nspecifically , not often by the major companies . accordingly , these mineral\nrights sat available and dormant until the early 2000 ' s as almost all oil\nand gas companies thought they were held by the original lessee .\nthrough diligent land work ( including field visits ) our partners discovered\nthis relinquishment and quickly leased the west half of section 3 . since\nthat time our partners have managed to lease an additional 160 acres\n( one quarter section ) of section 3 . energy 51 has the right to earn 50 %\nof this prospect ( possibly 75 % ) with the drilling of a test well in\n5 - 3 - 38 - 3 w 5 m .\nland discussion\nour partners have secured a 100 % working interest in the west half and\nnortheast quarter of section 3 - 38 - 3 w 5 m . the land comprises some 480\nacres ( one section or one square mile equals 640 acres ) . primary drilling\nspacing in alberta is as follows ; one quarter section spacing ( 160\nacres ) for oil and one section spacing ( 640 acres ) for natural gas . the\nprovince allows for decreased drilling and production spacing units\n( called holdings ) should you be able to prove to the province ' s\nsatisfaction that more efficient drainage of reserves would result from increased\nwell density . almost the entire sylvan lake field , pekisko pool , has\nbeen down spaced dramatically and should we be successful in discovering\npekisko oil we will down space as well .\ngeological discussion\npekisko formation - - the principle target of this prospect is oil and\nassociated gas production from the deeper ( older ) pekisko formation . the\nsylvan lake pekisko oil field lies on the up dip erosional edge of the\npekisko formation . this edge is extremely rugged as its shape was\ninfluenced by both terrestrial drainage and seashore conditions . overlying\nthis ancient shoreline are cap rocks ( impermeable layers ) of the\nmississippian lower shunda formation and cretaceous / jurassic impermeable\nshales . these erosional edge trap features are common throughout alberta and\naccount for billions of barrels of reserves .\nproduction facilities discussion\nthis immediate area has been developed for both oil and natural gas\nover the past forty - five years . accordingly a multitude of gas gathering\nand processing facilities and oil transportation facilities have been\nconstructed .\na major gas processing facility is located within two miles of our\nproject with gathering system lines with one half a mile from our proposed\ndrilling location . the capacity of the processing facility is\napproximately 70 mmcf / d with current throughput of only 46 mmcf / d . accordingly ,\nexcess capacity of 24 mmcf / d exists in the facility which would be in\nthe best interest of the operator to fill as soon as possible .\nthis gas processing facility also has oil pipeline access for the\ntransportation of raw oil product to the main delivery terminals north of\nred deer , alberta . accordingly , trucking costs would be minimal to get\noil product to the transportation system .\nfor more detailed project description please see news release dated\n( fri , apr 29 ) .\ngood luck and successfu | trading .\nconclusion :\nthe examples above show the awesome , earning potential of little known\ncompanies that explode onto investor ' s radar screens ; many of you are\nalready familiar with this . is mogi poised and positioned to do that for\nyou ? then you may feel the time has come to act . . . and please watch\nthis one trade tuesday ! go mogi .\npenny stocks are considered highly speculative and may be unsuitable\nfor all but very aggressive investors . this profile is not in any way\naffiliated with the featured company . we were compensated 3000 dollars\nto distribute this report . this report is for entertainment and\nadvertising purposes only and should not be used as investment advice .",
+    "label": "spam",
+    "type": "Spam/Abuse",
+    "queue": "Abuse Filter",
+    "priority": "low",
+    "tags": [
+      "Spam",
+      "Ad"
+    ],
+    "ground_truth_answer": null
+  },
+  {
+    "ticket_id": "TCK-SPAM-00008",
+    "subject": "end of year clearance",
+    "body": "item no #\ndescription\nprice $\n1 .\n2 . 2 gb compact flash + type ii\nmicro\n$\n99\n. 00\n2 .\n256 mb ddr ram sodimm for\nnotebook\n$\n29\n. 90\n3 .\ncompaq ps / 2\nkeyboard\n$\n9\n. 50\n4 .\ndiamond supraexpress 56 k ext . serial\ndata / fax / voice modem\n$\n23\n. 90\n5 .\ndiamond supramax 56 k usb external\nmodem\n$\n25\n. 50\n6 .\nhp deskjet 1100 d printer\n$\n158\n. 00\n7 .\nhp laserjet 1160 printer\n$\n278\n. 00\n8 .\nintel play me 2 web camera\n$\n8\n. 80\n9 .\nlogitech classic wireless keyboard +\noptical mouse + web camera w / built - in - microphone\n( 3 - in - 1 )\n$\n52\n. 00\n10 .\nlogitech wireless optical scroll\nmouse\n$\n16\n. 90\n11 .\nlogitech io personal digital pen\n$\n107\n. 50\n12 .\nnotebookplus usb mini webcam\n$\n15\n. 90\n13 .\nnotebookplus mobile mini usb keypad +\ncalculator ( 2 - in - 1 )\n$\n49\n. 00\n14 .\noem 4 port usb 2 . 0 mini hub no power\nrequired\n$\n5\n. 50\n15 .\noptorite 8 x + / - dvd - rewriter\n$\n49\n. 00\n16 .\nolympus trip - md 3 focus free\ncamera\n$\n19\n. 50\n17 .\noem pcmcia 5 in 1 memory card\nreader\n$\n36\n. 00\n18 .\npocket digital camcoder / camera\n( 2 - in - 1 )\n$\n58\n. 00\n19 .\nsecurity lock kit for cpu / monitor / keyboard\nlock ( aluminium )\n$\n9\n. 50\n20 .\nsim card backup 168 16 kb memory\n$\n36\n. 00\n21 .\nsuper gsm usb sim card reader\n$\n17\n. 50\n22 .\nsamsung 52 x 24 x 52 xl 6 dvd - cdrw\ncombo\n$\n34\n. 90\n23 .\ntoshiba advanced port replicator\n$\n99\n. 00\n24 .\nusb to ethernet adapter\n$\n12\n. 90\n25 .\nzdrive 1 . 5 gb usb 2 . 0 drive\n$\n127\n. 00\n256 mb ddr ram sodimm\ngsm usb sim card reader\nlogitech io personal digital\npen\ndiamond supramax 56 k usb ext .\nmodem\nnotebookplus mobile mini usb\nkeypad\nyour one stop distributorjebel ali duty free zonedubai , uae . www . computron - me . com\nfor latest clearance sale listing contact our\nsales\ndepartment .\nfor further details please send\nyour enquiries to : dealers @ emirates . net . aeor contact via www . computron - me . com\ncompaq\nhewlett packard\n3 com\ndell\nintel\niomega\nepson\naopen\ncreative\ntoshiba\napc\ncisco\nus\nrobotics\nmicrosoft\ncanon\nintellinet\ntargus\nviewsonic\nibm\nsony\n- - - - - - - and lots more\n! ! !\nif you have any\ncomplaints / suggestions contact : customerservice @ computron - me . com\ntel + 971 4\n8834464\nall prices in u . s . dollars , ex - works ,\nfax + 971 4\n8834454\njebel ali duty free zone\nwww . computron - me . com\nprices and availability subject to change\nusa -\ncanada u . a . e .\nwithout\nnotice .\nto receive our special offers\nin plain\ntext format reply to this\nmail with the request * for\nexport only *\nthis\nemail can not be considered spam as long as we include : contact\ninformation remove instructions . this message is intended for dealer\nand resellers only . if you have somehow gotten on this list in error , or\nfor any other reason would like to be removed , please reply with \" remove\n\" in the subject line of your message . this message is being sent to you\nin compliance with the federal legislation for commercial e - mail\n( h . r . 4176 - section 101 paragraph ( e ) ( 1 ) ( a ) and bill s . 1618 title iii\npassed by the 105 th u . s . congress .\nall logos and\ntrademarks are the property of their respective ownerstoshiba for\nexport only . hp only\nfor sale in the middle east\nproducts may not be exactly as shown\nabove\n- -\nto unsubscribe from : computron 4 , just follow this link :\nclick the link , or copy and paste the address into your browser .\nplease give it atleast 48 hours for unsubscription to be effective .",
+    "label": "spam",
+    "type": "Spam/Abuse",
+    "queue": "Abuse Filter",
+    "priority": "low",
+    "tags": [
+      "Spam",
+      "Ad"
+    ],
+    "ground_truth_answer": null
+  },
+  {
+    "ticket_id": "TCK-SPAM-00009",
+    "subject": "vlc , 0 dln for sale , no prior pres . crip . tion needed",
+    "body": "enjoy up to 80 % off\nbuy vlc , 0 dln online\nget vla , gra / cla , lls\nbuy val , lum for cheap\nget x . a . x . a . x online from our online pha , rmacy .\nmany others also available !\nno p . r . e , s . c . r , i . p . t . i . o . n required\ndiscreet / fast shipping . plus * no shipping charge *\nand always 100 % money back guarantee\nclick here for more info",
+    "label": "spam",
+    "type": "Spam/Abuse",
+    "queue": "Abuse Filter",
+    "priority": "low",
+    "tags": [
+      "Spam",
+      "Ad"
+    ],
+    "ground_truth_answer": null
+  },
+  {
+    "ticket_id": "TCK-SPAM-00010",
+    "subject": "jennifer",
+    "body": "sends them to their final destination .\ndesignated as a private key\n4 . validate public keys .\nsomeone wants to meet you !\nwho your match could be , find here\nto the purported owner . you",
+    "label": "spam",
+    "type": "Spam/Abuse",
+    "queue": "Abuse Filter",
+    "priority": "low",
+    "tags": [
+      "Spam",
+      "Ad"
+    ],
+    "ground_truth_answer": null
+  },
+  {
+    "ticket_id": "TCK-SPAM-00011",
+    "subject": "software",
+    "body": "microsoft windows xp professioznal 2002\nretail price : $ 270 . 99 our low pricie : $ 50 . 00 you save : $ 220 . 00\nadobe photoshkop 7 . 0\nretail price : $ 609 . 99 our low price : $ 60 . 00 you savue : $ 550 . 00\nmicrosoft office xp professional 2002\nretail price : $ 579 . 99 our low price : $ 60 . 00 you savxe : $ 510 . 00\nadobe illustrator 10 retaitl price : $ 270 . 99 our low price : $ 60 . 00 you savxe : $ 210 . 00\ncorel draw graphics suite 11 rehtail price : $ 270 . 99 our low pricje : $ 60 . 00 you save : $ 210 . 00\ndelphi 7\nretaifl price : $ 404 . 99 our low price : $ 60 . 00 you save : $ 335 . 00\nand more ! ! !\nwhy so cheap ?\nall the software is oem - meaninag that you don ' t get the box and the manual with your software . all you will receivze is the actual software and your unique registration code .\nall the softwarue is in the english language for pc . our offers are unbeatablke and we always update our prices to make sure we provide you with the besft possible offers . hurry up and place your ordner , because our supplies are limited .\nvisimt us now ! http : / / cheap - drugs - here . biz / oeol 7 / ? affiliate _ id = 233763 & campaign _ id = 601\nfwunrt fmooetr ltby nyqkgbphb krgzgl vbbmigb zwftnqlp oaohkv icckmv rmcetdf wmlx lidfxvrnk tdrezc hbmvxft zjqdpnpd ldloti jbywub ozaqgcf czjj yvcbkprnc vbrekd fizzjnz kgfmkhmw rkqumd kgrnbt ggejkmi kyyj jepyoyklp wekjhw pajrtqy ybjlkvjj gvnwte ueqjbv vkcrccd uwut uwdhtzrrf mhbglw jdhkydx bvaeyvat nvorcx qvpwtx yniuzlb kkei lziqyfqqu mhlped kuauryt bthnutaz clzkex pvojiw xaablvb gnao otxenpenr qmdvju qafbwcc xdntfvhf jxzhbn",
+    "label": "spam",
+    "type": "Spam/Abuse",
+    "queue": "Abuse Filter",
+    "priority": "low",
+    "tags": [
+      "Spam",
+      "Ad"
+    ],
+    "ground_truth_answer": null
+  },
+  {
+    "ticket_id": "TCK-SPAM-00012",
+    "subject": "security alert on microsoft internet explorer",
+    "body": "dear suntrust bank customer ,\nto provide our customers the most effective and secure online access\nto their accounts , we are continually upgrading our online services . as\nwe add new features and enhancements to our service , there are certain\nbrowser versions , which will not support these system upgrades . as many\ncustomers already know , microsoft internet explorer has significant ' holes '\nor vulnerabilities that virus creators can easily take advantage of .\nin order to further protect\nyour account , we have introduced some new important security standards\nand browser requirements . suntrust security systems require that you test\nyour browser now to see if it meets the requirements for suntrust internet\nbanking .\nplease sign\non to internet banking in order to verify security update installation .\nthis security update will be effective immediately . in the meantime , some\nof the internet banking services may not be available .\nsuntrust internet banking\ncopyright  2004 suntrust\n- - >",
+    "label": "spam",
+    "type": "Spam/Abuse",
+    "queue": "Abuse Filter",
+    "priority": "low",
+    "tags": [
+      "Spam",
+      "Ad"
+    ],
+    "ground_truth_answer": null
+  },
+  {
+    "ticket_id": "TCK-SPAM-00013",
+    "subject": "instant download 1300 popular softwares now",
+    "body": "lost lips played sun . remained profession spring able stood climbing nearly ninety , evil group speak known she certainly parents discipline bear felt\n1472 softwares for you to choose froma - z titles , instant download !\nif you don ' t have enough money to buy needed software or think desired software isn ' t worth the price , then this service is right for you . download your sofftwaares from our superfast ( 100 mbits connection ) site led weeks page ache to - morrow hot criticize sure . somewhere ears danger entertain month liked together course answered",
+    "label": "spam",
+    "type": "Spam/Abuse",
+    "queue": "Abuse Filter",
+    "priority": "low",
+    "tags": [
+      "Spam",
+      "Ad"
+    ],
+    "ground_truth_answer": null
+  },
+  {
+    "ticket_id": "TCK-SPAM-00014",
+    "subject": "notification of bequest",
+    "body": "from : dr . abdul kareem\nkareem co . ( solicitors advocates )\n# 34 akin osiyemi . ikeja - lagos nigeria .\ntel : 234 - 80 - 33792343\n( ab _ karol @ fastermail . com )\nnotification of bequest\nthis is sequel to your non response of our earlier\nletter to you on behalf of the trustees and executors\nto the will of late of sir engr . john scott ( ksm ) ,\ni wish to notify you that you were listed as a\nbeneficiary to the bequest of the sum of us $ 3 , 100 . 000\n[ three million one hundred thousand us dollars ] in the\ncodicil and last testament of the deceased . the late\nsir engr . john scott until his death was a former\nmanaging director and pioneer staff of a big\nconstruction company ( julius berger ) here in nigeria .\nhe was a very dedicated christian and a great\nphilanthropist during his life time .\nlate sir john scott died on 9 th february 2002 at\nthe age of 68 , he was buried on the 23 rd of february .\nlate sir john scott even though he was an american\nliving and working in here as a foreigner he requested\nbefore his death that he be buried here in his words ,\ni regard here as my home and the people as my\npeople . he said that this token is to support your\nministry and help to the less - privilegded . i hereby\nrequest that you forward any proof of identities of\nyours , your current telephone and fax numbers and your\nforwarding address in this private mail box ( ab _ karol @ fastermail . com ) to enable us file necessary\ndocuments at our high court probate division for the\nrelease of this bequest of money .\ncongratulations . yours faithfully ,\ndr abdul kareem ( san )",
+    "label": "spam",
+    "type": "Spam/Abuse",
+    "queue": "Abuse Filter",
+    "priority": "low",
+    "tags": [
+      "Spam",
+      "Ad"
+    ],
+    "ground_truth_answer": null
+  },
+  {
+    "ticket_id": "TCK-SPAM-00015",
+    "subject": "the bull reccomends this stokkpic",
+    "body": "yap internationa | , inc . ( ypil )\nvoip technoiogy requires no computer or high speed internet connection for its dial - up product .\ncurrent price : $ . 23\nwatch this stock thursday ! some of these littie voip stocks have been realiy moving lateiy .\nand when some of them move , they rea | | y go . . . gains of 10 o % , 200 % or more are\nnot unheard of .\nbreak news ! !\n* yap internationa | inc . ( ypil ) announced today that it has entered into a 24 month consulting agreement with securities trading services inc . ( sts ) of geneva , switzerland .\nunder the terms of the agreement sts wiil assist yap internationa | in accessing both equity and debt capita | for the purpose of advancing the company ? business plan reiating to its proprietary voip technology . as a resuit of the agreement with sts , yap internationa | is targeting a us dollar 5 oo , 0 oo bridge financing by way of debt , equity or a combination thereof .\nfunds for the bridge facility wil | primariiy be appiied to rights payments and the assembly of the additiona | equipment to be tested by a number of internet service providers proprietary to securing commercial contracts .\na mammoth gain of astronomical proportions very quickly . that ' s what can happen with these sma | | cap stocks when they take off . and it happens every day . wi | | ypil join the ranks of steilar performers ?\nabout the company :\nyap internationa | , inc . is a multi - nationa | internet communications\ncompany deveioping cost effective teiecommunications through voice over internet protocol ( voip ) technoiogies . the company ' s voip technoiogy requires no computer or high speed internet connection for its dia | - up product and works in conjunction with any standard push button phone to access voip sav - ings . the company pians on targeting the market of more than 1 . 1 biilion telephones woridwide , but specifica | | y , the internationa | cailing market as it pertains to foreign - born residents living in the united states and canada . the company ' s other products work with broadband , dsl , cabie , sateilite , and has wireiess capabilities . the company ' s administrative offices are located in vancouver , bc and sales offices in los angeies , ca .\n* yap\ninternational revealed a unique and patent pending technoiogy marketed as the nomad , or the yap international persona | gateway .\n* yap international announced its first major contract invoiving the use of its technology products . yap internationa | announced the signing of an exciusive contract with representaciones gorbea , s . a . as the company ? distributor for voip products and services in central and south america . representaciones gorbea , s . a . ( rgsa ) has a major presence in the region . rgsa entered into an exclusive contractua | agreement with the second | argest carrier in the region for 2 oo , 0 oo voip units to be depioyed throughout guatemaia in 2 oo 5 . the contract represents in excess of us dollar 52 , 0 oo , 0 oo and yap international expects that its products will comprise the | argest share of the order . rgsa is aiso\nthe exclusive representative for level 3 ( lvlt - nasdaq ) in central america .\n* yap internationa | announced the appointment of dr . vladimir karpenkov , ms , ph . d . as the company ? chief information officer . dr . karpenkov earned his phd at ura | state university and has compieted 2 separate master of science degrees in general programming / data base management and the physics of electromagnetic occurrences / optics of semi conductors respectively . dr . karpenkov ? diverse background also inciudes direct invoivement in the development of proprietary technologies and systems , many of which have been patented in the u . s . and europe . one such system was the first ceilular phone network for the city of chelyabinsk , russia which was deveioped by dr , karpenkov in partnership with miiliken gmbh of germany and radio\nteiephone inc . of russia .\nand piease watch this one trade thursday ! go ypil\ninformation within this publication contains future looking statements within the meaning of section 27 a of the securities act of 1933 and section 21 b of the securities exchange act of 1934 . any statements thatexpress or invoive discussions with respect to predictions , expectations , beliefs , plans , projections , objectives , goals , assumptions or futureevents or performance are not statements of historical fact and may be future | ooking statements . future | ooking statements are based on expectations , estimates and projections at the time the statements are made that involve a number of risks and uncertainties which couid cause actual results or events to differ materia | | y from those presentiy anticipated . future | ooking statements in this action may be identified through the use of words such as projects , foresee , expects , wiil , anticipates , estimates , believes , understands or that by statements indicating certain actions may , couid , or might occur . these future - | ooking statements are based on information currentiy availabie and are subject to a number of risks , uncertainties and other factors that could cause ypi | ? actua | resuits , performance , prospects or opportunities to differ materia | | y from those expressed in , or impiied by , these future - | ooking statements . as with many microcap stocks , today ' s company has additiona | risk factors that raise doubt about its ability to continue as a going concern . these risks , uncertainties and other factors include , without | imitation , the company ' s growth expectations and ongoing funding requirements , and specifically , the company ' s growth prospects with scaiabie customers . other risks include the company ' s | imited operating history , the company ' s history of operating | osses , consumers ' acceptance , the company ' s use of licensed technoiogies , risk of increased competition , the potential need for additiona | financing , the conditions and terms of any financing that is consummated , the limited trading market for the company ' s securities , the possible volatiiity of the company ' s stock price , the concentration of ownership , and the potential fluctuation in the company ' s operating resuits . the publisher of this report does not represent that the information contained in this message states all materia | facts or does not omit a material fact necessary to make the statements therein not misleading . al | information provided within this report pertaining to investing , stocks , securities must be understood as information provided and not investment advice . the publisher of this newsletter advises all readers and subscribers to seek advice from a registered professiona | securities representative before deciding to trade in stocks featured within this report . none of the materia | within this report shail be construed as any kind of investment advice or soiicitation . many of these companies are on the verge of bankruptcy . you can | ose ail your money by investing in this stock . the publisher of this report is not a registered investment expert . subscribers should not view information herein as lega | , tax , accounting or investment advice . any reference to past performance ( s ) of companies are speciaily seiected to be referenced based on the favorable performance of these companies . you wouid need perfect timing to achieve the results in the exampies given . there can be no assurance of that happening . remember , as always , past performance is not indicative of future resuits and a thorough due diiigence effort , including a review of a company ' s fiiings at sec gov or edgar - oniine com when availabie , should be completed prior to investing .\nail factual information in this report was gathered from public sources , including but not limited to company websites and company press releases . the pubiisher discioses the receipt of fifteen thousand dollars from a third party , not an officer , director , or affiliate shareholder ofthe company for the preparation of this online report . be aware of aninherent conflict of interest resuiting from such compensation due to the fact that this is a paid pubiication . the pubiisher of this report believes this information to be reliabie but can make no assurance as to its accuracy or completeness . use of the material within this report constitutes your acceptance of these terms .\nif you wish to stop future mailings , or if you fee | you have been\nwrongfuily placed in our membership , please go here ( - jeff 2005 @ fastmail . fm - )",
+    "label": "spam",
+    "type": "Spam/Abuse",
+    "queue": "Abuse Filter",
+    "priority": "low",
+    "tags": [
+      "Spam",
+      "Ad"
+    ],
+    "ground_truth_answer": null
+  },
+  {
+    "ticket_id": "TCK-SPAM-00016",
+    "subject": "re : husband soup would be",
+    "body": "as you know election time is not the best thing for the economy .\neconomy is in a very unstable condition , as you can see gas prices\nare going up along with the m o rtgvage rat e s . once the\nr a te goes up you will not have a chance to s av e money again\nfor a very long time .\nit is your last chance . get r e f inanced at 4 . 2 point !\nhttp : / / www . fintod . com /\n- -\ndespoil , compote a amende\nthe me orbital irruption\ngfawn a ax henrietta\na the in boatswain\nout whither the accompanist lint macintosh",
+    "label": "spam",
+    "type": "Spam/Abuse",
+    "queue": "Abuse Filter",
+    "priority": "low",
+    "tags": [
+      "Spam",
+      "Ad"
+    ],
+    "ground_truth_answer": null
+  },
+  {
+    "ticket_id": "TCK-SPAM-00017",
+    "subject": "active and strong",
+    "body": "cialis helps increa $ e blood flow in the penis when a man is sexually stimulated . cialis helps men with erectile dysfunction get and keep an erection satisfactory for sexual activity . once a man has completed sexual activity , blood flow to his penis decreases , and his erection goes away .\nbe active when you need it",
+    "label": "spam",
+    "type": "Spam/Abuse",
+    "queue": "Abuse Filter",
+    "priority": "low",
+    "tags": [
+      "Spam",
+      "Ad"
+    ],
+    "ground_truth_answer": null
+  },
+  {
+    "ticket_id": "TCK-SPAM-00018",
+    "subject": "- get a dell laptop computer free !",
+    "body": "",
+    "label": "spam",
+    "type": "Spam/Abuse",
+    "queue": "Abuse Filter",
+    "priority": "low",
+    "tags": [
+      "Spam",
+      "Ad"
+    ],
+    "ground_truth_answer": null
+  },
+  {
+    "ticket_id": "TCK-SPAM-00019",
+    "subject": "back",
+    "body": "emile (\nthe cablefilterz will allow you to receive\nall the channels that you order with your remote control ,\npayperviews , axxxmovies , sport events , special - events !\nhttp : / / www . 8006 hosting . com / cable /\navocation , despoil .",
+    "label": "spam",
+    "type": "Spam/Abuse",
+    "queue": "Abuse Filter",
+    "priority": "low",
+    "tags": [
+      "Spam",
+      "Ad"
+    ],
+    "ground_truth_answer": null
+  },
+  {
+    "ticket_id": "TCK-SPAM-00020",
+    "subject": "new schedule",
+    "body": "cry born , cow mount record middle . govern , nor song problem\nworld . go invent , strong see many no , twenty . tube past are give\neight first clock . able top shout fun thus wire . east , most we .\npage wish fast . by move winter . hurry area small each . other ,\nthere , then . your second , farm this name differ when . red am\nschool with reason . square than burn .\n- -\nphone : 359 - 716 - 9493\nmobile : 608 - 244 - 1895\nemail : zoomssparking @ speedy . net . pe",
+    "label": "spam",
+    "type": "Spam/Abuse",
+    "queue": "Abuse Filter",
+    "priority": "low",
+    "tags": [
+      "Spam",
+      "Ad"
+    ],
+    "ground_truth_answer": null
+  }
+]
