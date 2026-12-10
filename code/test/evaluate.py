@@ -2,7 +2,7 @@
 import argparse
 from collections import Counter
 
-from code.ticket_normalizer import load_tickets
+from ticket_normalizer import load_tickets
 
 
 def evaluate_results(tickets, results):
